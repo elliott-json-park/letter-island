@@ -2,7 +2,7 @@
 
 바다 위 작은 섬에 나만의 크리스마스 트리를 세우고, 친구들에게 연말 편지를 받는 서비스예요.
 
-**👉 [겨울섬 만들러 가기](https://letter-island.mo-campus.workers.dev)**
+**👉 [겨울섬 만들러 가기](https://letter-island.winter-letter.workers.dev)**
 
 <p>
   <img src="images/01-landing.jpg" width="240" alt="첫 화면">
